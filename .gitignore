@@ -1,0 +1,11 @@
+# Ignore Python virtual environments
+venv/
+__pycache__/
+*.pyc
+
+# Ignore dataset and model files if they’re large
+dataset/
+*.pkl
+
+# Ignore VS Code settings
+.vscode/

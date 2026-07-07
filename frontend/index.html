@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Recommendation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌱 Crop Recommendation System</h1>
+    <p class="subtitle">AI-Based Smart Farming</p>
+
+    <form id="cropForm">
+
+        <input type="number" id="N" placeholder="Nitrogen (N)" required>
+
+        <input type="number" id="P" placeholder="Phosphorus (P)" required>
+
+        <input type="number" id="K" placeholder="Potassium (K)" required>
+
+        <input type="number" step="0.01" id="temperature" placeholder="Temperature (°C)" required>
+
+        <input type="number" step="0.01" id="humidity" placeholder="Humidity (%)" required>
+
+        <input type="number" step="0.01" id="ph" placeholder="pH Value" required>
+
+        <input type="number" step="0.01" id="rainfall" placeholder="Rainfall (mm)" required>
+
+        <button type="submit">
+            Recommend Crop
+        </button>
+
+    </form>
+
+    <div id="result">
+
+        <h2>🌾 Recommended Crop</h2>
+
+        <div id="cropName"></div>
+
+        <p>
+            Suitable for the given soil and weather conditions.
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
